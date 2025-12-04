@@ -1,0 +1,9 @@
+movie,user,rating,genre
+Inception,101,5,Sci-Fi
+Inception,102,4,Sci-Fi
+Avatar,101,4,Sci-Fi
+Avatar,103,5,Sci-Fi
+Titanic,101,3,Romance
+Titanic,104,5,Romance
+Joker,105,4,Thriller
+Joker,101,5,Thriller
